@@ -9,3 +9,7 @@ Gather 3–10 friends and pass one iPhone or iPad around. One player writes a se
 Support: questions or problems? Email appocalypto.apps@gmail.com or create a GitHub issue.
 
 Privacy policy: https://github.com/appocalypto/ChainParty/blob/main/privacy.md
+
+## License
+
+©️ 2026 Appocalypto. All rights reserved.
