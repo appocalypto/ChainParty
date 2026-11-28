@@ -31,6 +31,10 @@ For privacy questions, contact the publisher at [appocalypto.apps@gmail.com](mai
 
 When you email us, we receive your email address, message, and any attachments you include. We use this information to respond to support and privacy requests.
 
+We handle routine support emails based on our legitimate interest in responding to users and troubleshooting the app (GDPR Article 6(1)(f)). We handle formal privacy rights requests to comply with our legal obligations (GDPR Article 6(1)(c)).
+
+We keep routine support emails while we work on your request and delete them once the request is resolved and the correspondence is no longer needed for follow-up. We may keep relevant correspondence longer when necessary to comply with a legal obligation or handle a dispute.
+
 ## Your privacy rights
 
 For personal data we receive through support, you can ask to access, correct, or delete it, restrict or object to its use, or receive a portable copy where applicable. To exercise your rights, email [appocalypto.apps@gmail.com](mailto:appocalypto.apps@gmail.com). You can also lodge a complaint with Spain’s data protection authority, the Agencia Española de Protección de Datos ([AEPD](https://www.aepd.es/)).
