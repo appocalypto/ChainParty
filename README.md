@@ -1,6 +1,6 @@
 # ChainParty
 
-<img src="./chain-party-logo.png" alt="Chain Party logo" width="340">
+<img src="./chain-party-logo.svg" alt="Chain Party logo" width="340">
 
 A pass-the-phone party game where friends write, draw, and guess.
 
